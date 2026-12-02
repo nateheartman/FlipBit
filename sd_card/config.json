@@ -1,0 +1,15 @@
+{
+  "presets_min": [
+    5,
+    10,
+    25,
+    60
+  ],
+  "selected_alert": 0,
+  "alert_mode": "chime_vibe",
+  "display_mode": "minutes",
+  "volume": 150,
+  "brightness": 160,
+  "low_battery_pct": 20,
+  "chime_repeat": 2
+}
